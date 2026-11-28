@@ -17,6 +17,10 @@
 #define TFT_BL   27
 #define TFT_BACKLIGHT_ON HIGH
 
+// Touch controller (XPT2046) shares the display SPI bus
+#define TOUCH_CS 33
+#define SPI_TOUCH_FREQUENCY 2500000
+
 #define USE_HSPI_PORT
 
 #define LOAD_GLCD
